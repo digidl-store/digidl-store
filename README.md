@@ -22,6 +22,30 @@ Keep household income, spending, recurring bills and savings goals in one Excel 
 
 [Get the Household Budget Planner](https://digidl.gumroad.com/l/household-budget-planner)
 
+## Freelancer Revision Tracker and Change Order Template for Google Sheets
+
+**$11.99** · one-time purchase
+
+A Google Sheet for freelancers. See what is extra and copy a ready change order into your email.
+
+[Get the Freelancer Revision Tracker and Change Order Template](https://digidl.gumroad.com/l/freelancer-revision-and-extra-work-ledger)
+
+## Voiceover Audition & Booking Tracker for Google Sheets
+
+**$11.99** · one-time purchase
+
+A Google Sheet for voice actors. Log every audition, see your booking rate, and track who still owes you.
+
+[Get the Voiceover Audition & Booking Tracker](https://digidl.gumroad.com/l/voiceover-audition-and-booking-tracker)
+
+## Indie Author ARC & Book Launch Tracker for Google Sheets
+
+**$11.99** · one-time purchase
+
+A Google Sheet for indie authors. Track review copies, readers, launch tasks and promos for each book.
+
+[Get the Indie Author ARC & Book Launch Tracker](https://digidl.gumroad.com/l/indie-author-arc-and-book-launch-tracker)
+
 ## Free Geometric Nature Coloring Book, 30+ Coloring Pages
 
 **Free**
