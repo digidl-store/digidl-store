@@ -46,6 +46,14 @@ A Google Sheet for indie authors. Track review copies, readers, launch tasks and
 
 [Get the Indie Author ARC & Book Launch Tracker](https://digidl.gumroad.com/l/indie-author-arc-and-book-launch-tracker)
 
+## Reseller Profit & Inventory Tracker for Google Sheets
+
+**$9.99** · one-time purchase
+
+A Google Sheet for resellers. Log what you buy, see the profit on each sale, and remember to take sold items down on the other sites.
+
+[Get the Reseller Profit & Inventory Tracker](https://digidl.gumroad.com/l/reseller-profit-and-inventory-tracker)
+
 ## Free Geometric Nature Coloring Book, 30+ Coloring Pages
 
 **Free**
@@ -61,3 +69,39 @@ Print-on-demand shirts with geometric animal designs: a bear, a giraffe, an elep
 [Shop on TeePublic](https://www.teepublic.com/user/digitaldlstudio)
 
 [Shop on Zazzle](https://www.zazzle.com/store/digitaldlstudio)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
