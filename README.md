@@ -68,40 +68,5 @@ Print-on-demand shirts with geometric animal designs: a bear, a giraffe, an elep
 
 [Shop on TeePublic](https://www.teepublic.com/user/digitaldlstudio)
 
-[Shop on Zazzle](https://www.zazzle.com/store/digitaldlstudio)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[Shop on Zazzle](https://www.zazzle.com.com/store/digitaldlstudio)
 
